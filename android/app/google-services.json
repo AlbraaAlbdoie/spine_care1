@@ -1,0 +1,54 @@
+{
+  "project_info": {
+    "project_number": "372043200200",
+    "project_id": "lec-33b11",
+    "storage_bucket": "lec-33b11.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:372043200200:android:e8293fe449f2a7efd317fd",
+        "android_client_info": {
+          "package_name": "com.example.spine_care"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "372043200200-fa30f7rshght43sghut06io6a5lqe6nr.apps.googleusercontent.com",
+          "client_type": 1,
+          "android_info": {
+            "package_name": "com.example.spine_care",
+            "certificate_hash": "677c8b94c09462a308cb5e386e92c38c221e534c"
+          }
+        },
+        {
+          "client_id": "372043200200-0gue9guhruobucbnt9j3lrplis0u8ora.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyCBvpr8cxsCNjoiegpGoqGz_LqNP4TfHzI"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "372043200200-0gue9guhruobucbnt9j3lrplis0u8ora.apps.googleusercontent.com",
+              "client_type": 3
+            },
+            {
+              "client_id": "372043200200-5gere6sdlkf1papfb3hho3e7v043ptmd.apps.googleusercontent.com",
+              "client_type": 2,
+              "ios_info": {
+                "bundle_id": "com.example.spineCare"
+              }
+            }
+          ]
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
